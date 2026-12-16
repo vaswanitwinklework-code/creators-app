@@ -1,0 +1,40 @@
+@import "tailwindcss";
+
+:root {
+  --ink: #353241;
+  --muted-ink: #5f5f69;
+  --primary: #18171d;
+  --disabled: #e6e5e7;
+  --disabled-ink: #a7a5ae;
+  --line: #e2e0e6;
+  --chip: #f1f0ec;
+  --social: #fafaf8;
+  --danger: #db332e;
+  --brand: #5a2efe;
+}
+
+@theme inline {
+  --color-ink: var(--ink);
+  --color-muted-ink: var(--muted-ink);
+  --color-primary: var(--primary);
+  --color-disabled: var(--disabled);
+  --color-disabled-ink: var(--disabled-ink);
+  --color-line: var(--line);
+  --color-chip: var(--chip);
+  --color-social: var(--social);
+  --color-danger: var(--danger);
+  --color-brand: var(--brand);
+  --font-sans: var(--font-geist);
+  --font-inter: var(--font-inter-face);
+  --shadow-card: 0 4px 16px rgb(0 0 0 / 0.08);
+  --shadow-modal: 0 16px 48px rgb(0 0 0 / 0.18);
+}
+
+body {
+  color: var(--ink);
+  background: #fff;
+}
+
+button:not(:disabled) {
+  cursor: pointer;
+}
