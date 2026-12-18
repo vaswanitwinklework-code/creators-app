@@ -28,7 +28,7 @@ export function ToastProvider({ children }: { children: ReactNode }) {
             {toast.undo && (
               <button
                 type="button"
-                className="font-semibold underline"
+                className="font-bold underline"
                 onClick={() => {
                   toast.undo?.();
                   setToast(null);

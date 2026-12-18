@@ -55,7 +55,7 @@ export function PhotoDialog({ state, onCancel, onSave, onFail, onRetry }: Props)
 function Actions({ onCancel, onConfirm, label }: { onCancel: () => void; onConfirm: () => void; label: string }) {
   return (
     <div className="mt-5 grid grid-cols-[1fr_206px] gap-3">
-      <Button variant="ghost" onClick={onCancel}>
+      <Button variant="ghost" onClick={onCancel} className="text-sm font-medium text-[#5f5f69]">
         Cancel
       </Button>
       <Button onClick={onConfirm}>{label}</Button>
